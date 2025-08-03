@@ -95,8 +95,8 @@ const Navigation = () => {
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-2">
-            <div className="text-2xl font-bold text-yellow-400">⚡</div>
-            <Link to="/" className="text-xl font-bold hover:text-yellow-400 transition-colors">
+            <div className="text-2xl font-bold text-lime-400">⚡</div>
+            <Link to="/" className="text-xl font-bold hover:text-lime-400 transition-colors">
               Phoenix Athletics Club
             </Link>
           </div>
@@ -104,23 +104,23 @@ const Navigation = () => {
           <div className="flex items-center space-x-4">
             {user ? (
               <>
-                <Link to="/dashboard" className="hover:text-yellow-400 transition-colors">
+                <Link to="/dashboard" className="hover:text-lime-400 transition-colors">
                   Dashboard
                 </Link>
-                <span className="text-yellow-400">Welcome, {user.full_name}</span>
+                <span className="text-lime-400">Welcome, {user.full_name}</span>
                 <button 
                   onClick={handleLogout}
-                  className="bg-red-600 hover:bg-red-700 px-4 py-2 rounded transition-colors"
+                  className="bg-black hover:bg-gray-800 text-lime-400 px-4 py-2 rounded transition-colors"
                 >
                   Logout
                 </button>
               </>
             ) : (
               <>
-                <Link to="/login" className="hover:text-yellow-400 transition-colors">
+                <Link to="/login" className="hover:text-lime-400 transition-colors">
                   Login
                 </Link>
-                <Link to="/register" className="bg-yellow-500 hover:bg-yellow-600 text-blue-900 px-4 py-2 rounded font-semibold transition-colors">
+                <Link to="/register" className="bg-lime-500 hover:bg-lime-600 text-black px-4 py-2 rounded font-semibold transition-colors">
                   Join Now
                 </Link>
               </>
