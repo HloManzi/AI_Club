@@ -249,13 +249,12 @@ metadata:
 
 test_plan:
   current_focus:
-    - "Member Registration API"
-    - "Member Login API with Sessions"
-    - "Member Profile API"
-    - "Logout API"
-    - "Auth Status Check API"
+    - "Registration Form"
+    - "Login Form"
+    - "Member Dashboard"
+    - "Authentication Context & Protected Routes"
   stuck_tasks: []
-  test_all: true
+  test_all: false
   test_priority: "high_first"
 
 agent_communication:
