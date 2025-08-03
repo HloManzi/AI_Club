@@ -29,7 +29,7 @@ body {
 }
 
 .btn-secondary {
-  @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold py-2 px-4 rounded-md transition-all duration-300;
+  @apply bg-lime-500 hover:bg-lime-600 text-black font-semibold py-2 px-4 rounded-md transition-all duration-300;
 }
 
 /* Custom form styles */
