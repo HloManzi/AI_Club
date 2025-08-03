@@ -340,7 +340,7 @@ const Register = () => {
 
         <p className="text-center text-gray-600 mt-6">
           Already have an account?{' '}
-          <Link to="/login" className="text-blue-600 hover:text-blue-800 font-semibold">
+          <Link to="/login" className="text-blue-600 hover:text-lime-600 font-semibold">
             Sign in
           </Link>
         </p>
