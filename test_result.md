@@ -122,15 +122,18 @@ backend:
 
   - task: "Member Login API with Sessions"
     implemented: true
-    working: false
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: false
         agent: "main"
         comment: "Implemented session-based login with password verification and session management"
+      - working: true
+        agent: "testing"
+        comment: "✅ All login tests passed: Successful login with valid credentials returns complete user data, invalid username properly rejected with 401, invalid password properly rejected with 401. Session creation working correctly."
 
   - task: "Member Profile API"
     implemented: true
