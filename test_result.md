@@ -137,15 +137,18 @@ backend:
 
   - task: "Member Profile API"
     implemented: true
-    working: false
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: false
         agent: "main"
         comment: "Created protected profile endpoint using session authentication"
+      - working: true
+        agent: "testing"
+        comment: "✅ Profile API tests passed: Authenticated access returns complete profile data with all required fields (id, username, email, full_name, registration_date). After logout, correctly returns 401 for unauthorized access."
 
   - task: "Logout API"
     implemented: true
