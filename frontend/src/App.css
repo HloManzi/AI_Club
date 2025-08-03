@@ -117,7 +117,7 @@ body {
 
 /* Member card enhancements */
 .member-info-card {
-  @apply bg-white rounded-lg shadow-md p-6 border-l-4 border-blue-500;
+  @apply bg-white rounded-lg shadow-md p-6 border-l-4 border-lime-500;
 }
 
 .member-info-card:hover {
