@@ -145,10 +145,10 @@ const Home = () => {
             Rise above your limits. Join our community of dedicated athletes and achieve your fitness goals with professional training and supportive teammates.
           </p>
           <div className="space-x-4">
-            <Link to="/register" className="bg-yellow-500 hover:bg-yellow-600 text-blue-900 px-8 py-3 rounded-lg text-lg font-semibold transition-colors">
+            <Link to="/register" className="bg-lime-500 hover:bg-lime-600 text-black px-8 py-3 rounded-lg text-lg font-semibold transition-colors">
               Join Our Club
             </Link>
-            <Link to="/login" className="border-2 border-white hover:bg-white hover:text-blue-900 px-8 py-3 rounded-lg text-lg font-semibold transition-colors">
+            <Link to="/login" className="border-2 border-lime-400 hover:bg-lime-400 hover:text-black px-8 py-3 rounded-lg text-lg font-semibold transition-colors">
               Member Login
             </Link>
           </div>
