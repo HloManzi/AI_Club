@@ -130,7 +130,7 @@ body {
 }
 
 .update-card {
-  @apply border-l-4 pl-4 py-3 border-gray-200 hover:border-blue-500 transition-colors duration-200;
+  @apply border-l-4 pl-4 py-3 border-gray-200 hover:border-lime-500 transition-colors duration-200;
 }
 
 /* Form validation styles */
