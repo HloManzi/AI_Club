@@ -107,15 +107,18 @@ user_problem_statement: "Create a fully functional athletics club website with m
 backend:
   - task: "Member Registration API"
     implemented: true
-    working: false
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: false
         agent: "main"
         comment: "Created registration endpoint with bcrypt password hashing, email/username validation, MongoDB storage"
+      - working: true
+        agent: "testing"
+        comment: "✅ All registration tests passed: Valid registration with realistic data (sarah_runner/sarah.johnson@email.com), duplicate username validation working correctly, duplicate email validation working correctly. Password hashing and MongoDB storage verified. Fixed missing itsdangerous dependency."
 
   - task: "Member Login API with Sessions"
     implemented: true
