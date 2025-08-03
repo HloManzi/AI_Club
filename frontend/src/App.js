@@ -524,28 +524,28 @@ const Dashboard = () => {
           <h2 className="text-2xl font-semibold text-gray-800 mb-6">Club Updates</h2>
           
           <div className="space-y-6">
-            <div className="border-l-4 border-blue-500 pl-4">
+            <div className="border-l-4 border-lime-500 pl-4">
               <h3 className="font-semibold text-gray-800">🏃‍♂️ Summer Training Program</h3>
               <p className="text-gray-600 mt-1">
                 Join our intensive summer training program starting next month. Focus on endurance, speed, and technique improvement.
               </p>
-              <span className="text-sm text-blue-600">Posted 2 days ago</span>
+              <span className="text-sm text-lime-600">Posted 2 days ago</span>
             </div>
             
-            <div className="border-l-4 border-green-500 pl-4">
+            <div className="border-l-4 border-blue-500 pl-4">
               <h3 className="font-semibold text-gray-800">🏆 Regional Championship</h3>
               <p className="text-gray-600 mt-1">
                 Phoenix Athletics Club is participating in the Regional Championship this fall. Registration for team selection is now open.
               </p>
-              <span className="text-sm text-green-600">Posted 5 days ago</span>
+              <span className="text-sm text-blue-600">Posted 5 days ago</span>
             </div>
             
-            <div className="border-l-4 border-yellow-500 pl-4">
+            <div className="border-l-4 border-black pl-4">
               <h3 className="font-semibold text-gray-800">💪 New Equipment Added</h3>
               <p className="text-gray-600 mt-1">
                 We've added new strength training equipment to our gym facilities. Come check out the latest additions to enhance your workout.
               </p>
-              <span className="text-sm text-yellow-600">Posted 1 week ago</span>
+              <span className="text-sm text-gray-800">Posted 1 week ago</span>
             </div>
           </div>
         </div>
