@@ -437,7 +437,7 @@ const Login = () => {
 
         <p className="text-center text-gray-600 mt-6">
           Don't have an account?{' '}
-          <Link to="/register" className="text-blue-600 hover:text-blue-800 font-semibold">
+          <Link to="/register" className="text-blue-600 hover:text-lime-600 font-semibold">
             Join now
           </Link>
         </p>
