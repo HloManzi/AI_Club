@@ -183,11 +183,11 @@ const Home = () => {
       </div>
 
       {/* CTA Section */}
-      <div className="bg-gray-800 text-white py-16">
+      <div className="bg-black text-white py-16">
         <div className="max-w-4xl mx-auto text-center px-4">
           <h2 className="text-3xl font-bold mb-4">Ready to Transform Your Athletic Journey?</h2>
           <p className="text-lg mb-8">Join hundreds of athletes who have achieved their dreams with Phoenix Athletics Club.</p>
-          <Link to="/register" className="bg-yellow-500 hover:bg-yellow-600 text-gray-800 px-8 py-3 rounded-lg text-lg font-semibold transition-colors">
+          <Link to="/register" className="bg-lime-500 hover:bg-lime-600 text-black px-8 py-3 rounded-lg text-lg font-semibold transition-colors">
             Start Your Journey Today
           </Link>
         </div>
